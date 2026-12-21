@@ -7,9 +7,10 @@ Scientist in spatial biology and tissue imaging. 5+ years of industry wet-lab R&
 - [AbScout](https://suyogpathare.com/abscout/): antibody search and panel builder for multiplex tissue imaging
 - [PanelScout](https://suyogpathare.com/panelscout/): check a gene list against various spatial platforms
 - [Methods Writer](https://suyogpathare.com/methods/): methods section and channel metadata organized by the MITI reporting guidelines
+- [MITI Checker](https://suyogpathare.com/miti-check/): check MITI and HTAN2 metadata tables before submitting a dataset
 
-Cite the web tools as: Pathare S. *AbScout, PanelScout and Methods Writer: panel design and methods reporting tools for spatial biology.* Zenodo. [doi:10.5281/zenodo.24326636](https://doi.org/10.5281/zenodo.24326636)
+Cite the web tools as: Pathare S. *AbScout, PanelScout, Methods Writer and MITI Checker: panel design and methods reporting tools for spatial biology.* Zenodo. [doi:10.5281/zenodo.24326636](https://doi.org/10.5281/zenodo.24326636)
 
-**Standards:** proposed additions to [MITI](https://github.com/miti-consortium/MITI), the reporting standard for multiplex tissue imaging.
+**Standards:** contributor to [MITI](https://github.com/miti-consortium/MITI), the reporting standard for multiplex tissue imaging (antigen retrieval fields, merged December 2026).
 
 [suyogpathare.com](https://suyogpathare.com) · [Google Scholar](https://scholar.google.com/citations?user=-JUJa9cAAAAJ) · [LinkedIn](https://www.linkedin.com/in/suyogpathare)
